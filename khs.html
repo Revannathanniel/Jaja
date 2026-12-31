@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kartu Hasil Studi</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e5e5e5;font-family:Arial,sans-serif;color:#333}
+.top{height:60px;background:#292929;color:white;text-align:right;padding:20px 8%}
+header{background:white;min-height:135px;padding:20px 10%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:20px}
+.logo{width:90px;height:90px;object-fit:contain}
+h1{font-size:32px;font-weight:500;color:black}
+nav{font-weight:bold;white-space:nowrap}
+main{background:white;width:86%;margin:25px auto;padding:20px}
+h3{border-bottom:1px solid #ccc;padding-bottom:15px}
+.info{color:#174e82;font-weight:bold;margin-top:30px}
+p{color:#28666a;line-height:1.5;font-size:17px}
+.selection{display:flex;align-items:center;gap:25px;margin:60px 25px}
+select{padding:12px;width:160px;background:#eee;border:1px solid #ccc}
+button{background:#5196b5;color:white;border:0;padding:12px 16px;cursor:pointer}
+.identity{width:100%;border-collapse:collapse;margin:35px 0 25px}
+.identity td{padding:10px;border-bottom:1px solid #ddd}
+.identity td:first-child{width:25%}
+.identity td:last-child{color:#315579}
+.wrap{overflow-x:auto}
+.khs{width:100%;border-collapse:collapse;font-size:14px}
+.khs th{background:#16818b;color:white;padding:12px 5px;border:1px solid #278e96}
+.khs td{padding:14px 7px;border:1px solid #e2e6e7}
+.khs tr:nth-child(even){background:#eff7fa}
+.khs .section{background:#18818a;color:white;text-align:center;font-weight:bold}
+.summary{margin-top:15px;line-height:1.8;font-size:13px}
+footer{background:#292929;color:#aaa;text-align:center;padding:15px;font-size:12px;margin-top:50px}
+@media(max-width:650px){
+header{padding:15px 5%;flex-wrap:wrap}
+.logo{width:70px;height:70px}
+h1{font-size:23px}
+nav{font-size:12px}
+main{width:90%;padding:15px}
+.khs{min-width:720px}
+}
+</style>
+</head>
+<body>
+
+<div class="top">⌂ Home　　♧ User Manual　　◉</div>
+
+<header>
+<div class="brand">
+<img src="logo_uncen_crop.png" class="logo">
+<h1>PORTAL AKADEMIK</h1>
+</div>
+<nav>ACADEMICS　│　VIRTUAL CLASS</nav>
+</header>
+
+<main>
+<h3>Kartu Hasil Studi</h3>
+
+<div class="info">Keterangan :</div>
+<p>Kartu Hasil Studi merupakan fasilitas yang dapat digunakan untuk melihat hasil studi mahasiswa persemester. Selain dapat dilihat secara online, hasil studi ini juga dapat dicetak.</p>
+
+<div class="selection">
+<label>Semester</label>
+<select><option>Gasal 2026/2027</option></select>
+<button onclick="location.reload()">LIHAT</button>
+</div>
+
+<table class="identity">
+<tr><td>Nama</td><td>REVAN NATHANIELLO SIMALEA</td></tr>
+<tr><td>NIM</td><td>2026021014030</td></tr>
+<tr><td>Program Studi</td><td>ILMU HUKUM</td></tr>
+<tr><td>Semester</td><td>Gasal 2026/2027</td></tr>
+</table>
+
+<div class="wrap">
+<table class="khs">
+<tr>
+<th>NO</th><th>KODE</th><th>MATA KULIAH</th><th>KELAS</th><th>W/P</th><th>SKS</th><th>NILAI</th>
+</tr>
+<tr class="section"><td colspan="7">NILAI KELAS PERKULIAHAN</td></tr>
+<tr><td>1</td><td>FHH264001</td><td>AGAMA</td><td>03 KRISTEN PROTESTAN</td><td>W</td><td>2</td><td></td></tr>
+<tr><td>2</td><td>FHH264007</td><td>BAHASA INDONESIA</td><td>01 REGULER</td><td>W</td><td>2</td><td></td></tr>
+<tr><td>3</td><td>FHH264009</td><td>BAHASA INGGRIS</td><td>01 REGULER</td><td>W</td><td>2</td><td></td></tr>
+<tr><td>4</td><td>FHH264111</td><td>ETNOGRAFI PAPUA</td><td>01 REGULER</td><td>W</td><td>2</td><td>A</td></tr>
+<tr><td>5</td><td>FHH264117</td><td>ILMU NEGARA</td><td>01 REGULER</td><td>W</td><td>2</td><td>A</td></tr>
+<tr><td>6</td><td>FHH264005</td><td>KEWARGANEGARAAN</td><td>01 REGULER</td><td>W</td><td>2</td><td>A</td></tr>
+<tr><td>7</td><td>FHH264003</td><td>PANCASILA</td><td>01 REGULER</td><td>W</td><td>2</td><td>A</td></tr>
+<tr><td>8</td><td>FHH264115</td><td>PENGANTAR HUKUM INDONESIA</td><td>01 REGULER</td><td>W</td><td>3</td><td>A</td></tr>
+<tr><td>9</td><td>FHH264113</td><td>PENGANTAR ILMU HUKUM</td><td>01 REGULER</td><td>W</td><td>3</td><td></td></tr>
+</table>
+</div>
+
+<div class="summary">
+Jumlah SKS diambil : 20<br>
+Jumlah mata kuliah diambil : 9<br>
+IP Kumulatif : 0.00<br>
+IP Semester : 0.00
+</div>
+
+</main>
+
+<footer>© 2015. GAMATECHNO INDONESIA ALL RIGHT RESERVED</footer>
+</body>
+</html>
