@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Akademik</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e5e5e5;font-family:Arial,sans-serif;color:#333}
+.top{height:60px;background:#292929;color:white;text-align:right;padding:20px 8%}
+header{background:white;min-height:135px;padding:20px 10%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:20px}
+.logo{width:90px;height:90px;object-fit:contain}
+h1{font-size:32px;font-weight:500;color:black}
+nav{font-weight:bold;white-space:nowrap}
+main{background:white;width:86%;margin:25px auto;padding:20px;min-height:355px}
+h3{border-bottom:1px solid #ccc;padding-bottom:15px}
+.info{color:#174e82;font-weight:bold;margin-top:30px}
+p{color:#28666a;line-height:1.5;font-size:17px}
+.selection{display:flex;align-items:center;gap:25px;margin:60px 25px}
+select{padding:12px;width:160px;background:#eee;border:1px solid #ccc}
+button{background:#5196b5;color:white;border:0;padding:12px 16px;cursor:pointer;font-size:15px}
+footer{background:#292929;color:#aaa;text-align:center;padding:15px;font-size:12px;margin-top:50px}
+@media(max-width:650px){
+header{padding:15px 5%;flex-wrap:wrap}
+.logo{width:70px;height:70px}
+h1{font-size:23px}
+nav{font-size:12px}
+main{width:90%}
+.selection{margin:45px 0;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<div class="top">⌂ Home　　♧ User Manual　　◉</div>
+
+<header>
+<div class="brand">
+<img src="logo_uncen_crop.png" class="logo">
+<h1>PORTAL AKADEMIK</h1>
+</div>
+<nav>ACADEMICS　│　VIRTUAL CLASS</nav>
+</header>
+
+<main>
+<h3>Kartu Hasil Studi</h3>
+
+<div class="info">Keterangan :</div>
+<p>
+Kartu Hasil Studi merupakan fasilitas yang dapat digunakan untuk melihat hasil studi mahasiswa persemester. Selain dapat dilihat secara online, hasil studi ini juga dapat dicetak.
+</p>
+
+<div class="selection">
+<label>Semester</label>
+<select>
+<option>Gasal 2026/2027</option>
+</select>
+
+<button onclick="window.location.href='khs.html'">LIHAT</button>
+</div>
+</main>
+
+<footer>
+© 2015. GAMATECHNO INDONESIA ALL RIGHT RESERVED
+</footer>
+
+</body>
+</html>
