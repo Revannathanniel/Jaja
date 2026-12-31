@@ -3,68 +3,309 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portal Akademik</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Akademik - Universitas Cenderawasih</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#e5e5e5;font-family:Arial,sans-serif;color:#333}
-.top{height:60px;background:#292929;color:white;text-align:right;padding:20px 8%}
-header{background:white;min-height:135px;padding:20px 10%;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.brand{display:flex;align-items:center;gap:20px}
-.logo{width:90px;height:90px;object-fit:contain}
-h1{font-size:32px;font-weight:500;color:black}
-nav{font-weight:bold;white-space:nowrap}
-main{background:white;width:86%;margin:25px auto;padding:20px;min-height:355px}
-h3{border-bottom:1px solid #ccc;padding-bottom:15px}
-.info{color:#174e82;font-weight:bold;margin-top:30px}
-p{color:#28666a;line-height:1.5;font-size:17px}
-.selection{display:flex;align-items:center;gap:25px;margin:60px 25px}
-select{padding:12px;width:160px;background:#eee;border:1px solid #ccc}
-button{background:#5196b5;color:white;border:0;padding:12px 16px;cursor:pointer;font-size:15px}
-footer{background:#292929;color:#aaa;text-align:center;padding:15px;font-size:12px;margin-top:50px}
-@media(max-width:650px){
-header{padding:15px 5%;flex-wrap:wrap}
-.logo{width:70px;height:70px}
-h1{font-size:23px}
-nav{font-size:12px}
-main{width:90%}
-.selection{margin:45px 0;flex-wrap:wrap}
+* {
+    box-sizing: border-box;
 }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: #e5e5e5;
+    color: #333;
+}
+
+/* TOP NAVIGATION */
+.topbar {
+    height: 60px;
+    flex-shrink: 0;
+    background: #292929;
+    color: white;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 7%;
+    gap: 45px;
+    font-size: 14px;
+}
+
+/* HEADER */
+.header {
+    background: white;
+    min-height: 135px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 10%;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand h1 {
+    font-size: 32px;
+    font-weight: 500;
+    color: #050505;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    font-size: 15px;
+}
+
+/* MAIN CONTENT */
+.container {
+    width: 86%;
+    margin: 25px auto;
+    background: white;
+    padding: 20px;
+    min-height: 355px;
+    flex: 1;
+}
+
+.container h3 {
+    margin-top: 0;
+    font-size: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 15px;
+}
+
+.info-title {
+    color: #174e82;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.description {
+    color: #28666a;
+    line-height: 1.5;
+    font-size: 17px;
+}
+
+/* SEMESTER */
+.selection {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 60px 25px;
+}
+
+.selection label {
+    color: #28666a;
+    min-width: 125px;
+}
+
+select {
+    padding: 12px;
+    width: 160px;
+    border: 1px solid #ccc;
+    background: #eee;
+    font-size: 14px;
+    color: #333;
+}
+
+button {
+    background: #5196b5;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #28718e;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    flex-shrink: 0;
+    background: #292929;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    margin-top: 0;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+
+    .topbar {
+        height: 55px;
+        padding: 0 5%;
+        gap: 20px;
+    }
+
+    .header {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        min-height: 135px;
+    }
+
+    .brand {
+        gap: 15px;
+    }
+
+    .logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    .brand h1 {
+        font-size: 24px;
+        white-space: normal;
+    }
+
+    .navigation {
+        margin-left: 90px;
+        font-size: 12px;
+        gap: 12px;
+    }
+
+    .container {
+        width: 90%;
+        padding: 18px;
+        margin: 25px auto;
+        min-height: 355px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .selection {
+        margin: 60px 10px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .selection label {
+        min-width: 100%;
+    }
+
+    .footer {
+        padding: 15px 8px;
+        font-size: 11px;
+    }
+}
+
 </style>
 </head>
+
 <body>
 
-<div class="top">⌂ Home　　♧ User Manual　　◉</div>
-
-<header>
-<div class="brand">
-<img src="logo_uncen_crop.png" class="logo">
-<h1>PORTAL AKADEMIK</h1>
+<!-- TOP BAR -->
+<div class="topbar">
+    <span>⌂ Home</span>
+    <span>♧ User Manual</span>
+    <span>◉</span>
 </div>
-<nav>ACADEMICS　│　VIRTUAL CLASS</nav>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="brand">
+        <img
+            src="logo_uncen_crop.png"
+            class="logo"
+            alt="Logo Universitas Cenderawasih"
+        >
+
+        <h1>PORTAL AKADEMIK</h1>
+    </div>
+
+    <nav class="navigation">
+        <span>ACADEMICS</span>
+        <span>│ VIRTUAL CLASS</span>
+    </nav>
+
 </header>
 
-<main>
-<h3>Kartu Hasil Studi</h3>
+<!-- MAIN CONTENT -->
+<main class="container">
 
-<div class="info">Keterangan :</div>
-<p>
-Kartu Hasil Studi merupakan fasilitas yang dapat digunakan untuk melihat hasil studi mahasiswa persemester. Selain dapat dilihat secara online, hasil studi ini juga dapat dicetak.
-</p>
+    <h3>Kartu Hasil Studi</h3>
 
-<div class="selection">
-<label>Semester</label>
-<select>
-<option>Gasal 2026/2027</option>
-</select>
+    <div class="info-title">
+        Keterangan :
+    </div>
 
-<button onclick="window.location.href='khs.html'">LIHAT</button>
-</div>
+    <p class="description">
+        Kartu Hasil Studi merupakan fasilitas yang dapat digunakan
+        untuk melihat hasil studi mahasiswa persemester. Selain dapat
+        dilihat secara online, hasil studi ini juga dapat dicetak.
+    </p>
+
+    <div class="selection">
+
+        <label for="semester">
+            Semester
+        </label>
+
+        <select id="semester">
+            <option value="2026/2027">
+                Gasal 2026/2027
+            </option>
+        </select>
+
+        <button type="button" onclick="lihatKHS()">
+            LIHAT
+        </button>
+
+    </div>
+
 </main>
 
-<footer>
-© 2015. GAMATECHNO INDONESIA ALL RIGHT RESERVED
+<!-- FOOTER -->
+<footer class="footer">
+    © 2015. GAMATECHNO INDONESIA ALL RIGHT RESERVED
 </footer>
+
+<!-- NAVIGATION SCRIPT -->
+<script>
+
+function lihatKHS() {
+
+    const semester = document.getElementById("semester").value;
+
+    if (semester === "2026/2027") {
+        window.location.href = "khs.html";
+    }
+
+}
+
+</script>
 
 </body>
 </html>
